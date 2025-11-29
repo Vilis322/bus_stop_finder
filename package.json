@@ -1,0 +1,37 @@
+{
+  "name": "bus-stop-finder",
+  "version": "1.0.0",
+  "description": "Web application for searching bus stops and the nearest bus arrivals",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "db:schema": "node scripts/apply-schema.js",
+    "db:migrate": "node scripts/migrate-schema.js",
+    "db:gtfs": "node scripts/apply-gtfs-schema.js",
+    "import:stops": "node scripts/import-stops.js",
+    "import:gtfs": "node scripts/import-gtfs.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "keywords": [
+    "bus",
+    "stops",
+    "finder",
+    "transport"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.5.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "eslint": "^8.55.0",
+    "jest": "^30.2.0",
+    "nodemon": "^3.0.2"
+  }
+}
